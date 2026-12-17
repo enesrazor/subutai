@@ -10,8 +10,8 @@ Repository guidance
 
 Primary files
 - SubutAI Instructions.pdf: Main introductory and usage document.
-- subutaiassist.md: Customer-facing response and evidence-handling guidance.
-- subutaiv16.md: Hybrid incident investigation framework and Section 8 response rules.
+- subutaiassistv23.md: Customer-facing response and evidence-handling guidance (Section 8 skill).
+- subutaiv23.md: Hybrid incident investigation framework and Section 8 response rules.
 
 Purpose of this file
 - To direct anyone opening the repository to the correct starting document.
